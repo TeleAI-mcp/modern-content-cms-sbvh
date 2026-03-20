@@ -1,2 +1,3 @@
-# modern-content-cms-sbvh
-A content management system for modern development workflows
+# Modern Content Cms Sbvh
+
+A content management system for modern development workflows.
